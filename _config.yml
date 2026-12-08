@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Haibo Wang (王海波)"
-description              : "hibwang@ucdavis.edu"
+description              : 
 repository               : "WHB139426/WHB139426.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Haibo Wang (王海波)"
   avatar           : "images/me.png"
-  bio              : "PhD student @ UC Davis"
+  bio              : "hibwang@ucdavis.edu"
   location         : "Davis, CA"
   employer         :
   pubmed           : 
